@@ -55,3 +55,6 @@ article{scroll-margin-top:calc(var(--review-nav-height,100px) + 12px)}
 figure.display-horizontal img,figure.display-vertical img{height:auto;aspect-ratio:auto;display:block}
 .ratio{display:block;margin:0 0 8px;font-size:14px;color:var(--accent)}
 @media(max-width:720px){.formatos .gallery{grid-template-columns:1fr}}
+
+.compact{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.compact-logo{display:block;width:150px;height:auto;flex:none}
